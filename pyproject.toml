@@ -1,0 +1,10 @@
+[project]
+name = "swaiohttp"
+version = "0.0.1"
+description = "Aiohttp with automatic OpenAPI generation"
+readme = "README.md"
+requires-python = ">=3.10.15"
+dependencies = [
+    "aiohttp>=3.12.15",
+    "pydantic>=2.11.7",
+]

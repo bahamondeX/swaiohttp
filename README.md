@@ -1,0 +1,1 @@
+# Aiohttp with automatic OpenAPI generation
